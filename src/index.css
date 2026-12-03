@@ -835,13 +835,6 @@ section[id] {
 .pricing-heading h2 {
   margin-top:23px
 }
-.pricing-heading>p:last-child {
-  font-size:11px;
-  line-height:1.9;
-  color:#716e66;
-  max-width:230px;
-  margin-top:25px
-}
 .pricing-options {
   display:grid;
   grid-template-columns:1fr 1fr;

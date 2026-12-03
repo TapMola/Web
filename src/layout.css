@@ -208,12 +208,6 @@ button[aria-disabled='true']:hover { transform: none; background: #2e302a; }
     gap: 24px clamp(24px, 4vw, 60px);
 }
 .pricing-heading h2 { margin: 0; }
-.pricing-heading > p:last-child {
-    max-width: 25ch;
-    margin-top: 12px;
-    font-size: 1rem;
-    line-height: 1.6;
-}
 .pricing-options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 2vw, 22px); }
 .price-option { padding: 16px clamp(10px, 2vw, 25px) 0; }
 .price-option.price-pair { background: #e8e0d480; }
@@ -225,6 +219,20 @@ button[aria-disabled='true']:hover { transform: none; background: #2e302a; }
 }
 .price-amount { margin-bottom: 12px; font-size: clamp(3.6rem, 6.6vw, 5.35rem); }
 .price-amount span { margin-left: 3px; font-size: .47em; line-height: 1.55; }
+.price-description {
+    max-width: 32ch;
+    margin-bottom: 12px;
+    color: #625c51;
+    font-size: .875rem;
+    line-height: 1.55;
+}
+.price-highlight {
+    margin-bottom: 14px;
+    color: #705742;
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1.45;
+}
 .price-choice { min-height: 44px; padding-block: 10px; font-size: .875rem; font-weight: 600; }
 
 .final-cta {
@@ -312,7 +320,6 @@ button[aria-disabled='true']:hover { transform: none; background: #2e302a; }
     .draggable-card .physical-card { width: clamp(138px, 43vw, 200px); }
     .draggable-card .physical-top .wordmark { font-size: clamp(16px, 5vw, 21px); }
     .physical-top svg { width: 18px; }
-    .pricing-heading > p:last-child { max-width: 34ch; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -18,7 +18,7 @@ npm run build
 npm run preview
 ```
 
-El build genera un sitio estático en `dist/` con rutas relativas. Este repositorio carece de un flujo de publicación automática.
+El build genera un sitio estático en `dist/` con rutas relativas. GitHub Actions ejecuta el build y publica `dist/` en [GitHub Pages](https://tapmola.github.io/Web/) con cada cambio en `main`.
 
 ## Demo y contacto
 

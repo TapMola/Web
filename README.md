@@ -1,1 +1,27 @@
-# Web
+# TapMola/Web
+
+Versión compacta de Tap Mola, basada en [TapMola/Info](https://github.com/TapMola/Info/tree/1b95e47f6e72572cee5b32d1d62346449dd18f2c). Reutiliza React, Motion, Instrument Serif y Manrope, las ilustraciones CSS, la demo NFC y los recursos de marca.
+
+## Vista previa local
+
+Con Node.js 22.18 o posterior:
+
+```sh
+npm ci
+npm run dev
+```
+
+Abre la dirección que indica Vite, normalmente [127.0.0.1:5173](http://127.0.0.1:5173/). Puedes compararla con la [web original](https://tapmola.github.io/Info/).
+
+```sh
+npm run build
+npm run preview
+```
+
+El build genera un sitio estático en `dist/` con rutas relativas. Este repositorio carece de un flujo de publicación automática.
+
+## Demo y contacto
+
+La demo simula la lectura NFC en el navegador. Puedes arrastrar la tarjeta a la parte superior del móvil o activar el botón. La notificación abre el perfil ficticio de Laura Martínez, con enlaces de ejemplo, descarga de vCard y reinicio.
+
+Los precios, el teléfono, el correo y el texto de WhatsApp se configuran en `src/data/config.ts`. Cada opción abre WhatsApp con la cantidad correspondiente en el borrador del mensaje.

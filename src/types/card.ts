@@ -6,6 +6,7 @@ export interface CustomLink {
 }
 export interface CardData {
     name: string;
+    initials?: string;
     email: string;
     business: string;
     role: string;

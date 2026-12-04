@@ -9,7 +9,7 @@ import { sampleProfile } from '../../data/demo';
 const statusText = {
     idle: 'Demostración preparada.',
     notification: 'Tarjeta NFC detectada.',
-    profile: 'Perfil digital de Laura Martínez abierto.',
+    profile: `Perfil digital de ${sampleProfile.name} abierto.`,
 };
 
 export function NFCDemo() {
@@ -106,7 +106,7 @@ export function NFCDemo() {
                                                 onClick={showProfile}
                                             >
                                                 <span><Wifi size={19} aria-hidden="true" /></span>
-                                                <span><strong>Tarjeta NFC detectada</strong><small>Abrir el perfil de Laura Martínez</small></span>
+                                                <span><strong>Tarjeta NFC detectada</strong><small>Abrir el perfil de {sampleProfile.name}</small></span>
                                                 <ArrowUpRight size={14} aria-hidden="true" />
                                             </motion.button>
                                         )}

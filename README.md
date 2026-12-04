@@ -22,6 +22,6 @@ El build genera un sitio estático en `dist/` con rutas relativas. GitHub Action
 
 ## Demo y contacto
 
-La demo simula la lectura NFC en el navegador. Puedes arrastrar la tarjeta a la parte superior del móvil o activar el botón. La notificación abre el perfil ficticio de Laura Martínez, con enlaces de ejemplo, descarga de vCard y reinicio.
+La demo simula la lectura NFC en el navegador. Puedes arrastrar la tarjeta a la parte superior del móvil o activar el botón. La notificación abre el perfil ficticio de Sandra M.I., con enlaces de ejemplo, descarga de vCard y reinicio.
 
-Los precios, el teléfono, el correo y el texto de WhatsApp se configuran en `src/data/config.ts`. Cada opción abre WhatsApp con la cantidad correspondiente en el borrador del mensaje.
+Los precios, el teléfono, el correo y el texto del pedido se configuran en `src/data/config.ts`. Al elegir una opción se pasa a contacto, donde WhatsApp y el correo preparan el mensaje con la cantidad y el precio total.

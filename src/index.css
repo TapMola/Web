@@ -234,26 +234,10 @@ section[id] {
   transform:translateY(0)
 }
 
-/* Editorial still life: original CSS illustration, no product material claims. */
-.hero {
-  position:relative;
-  display:grid;
-  grid-template-columns:48% 52%;
-  padding:132px 4vw 94px;
-  min-height:850px;
-  align-items:center;
-  gap:0
-}
-.hero-copy {
-  padding:18px 0 0 2.7vw;
-  position:relative;
-  z-index:2
-}
 .hero h1 {
   font-size:clamp(72px,7.7vw,118px);
   line-height:.92;
   position:relative;
-  max-width:530px;
   letter-spacing:-.05em
 }
 .heading-spark {
@@ -290,45 +274,6 @@ section[id] {
   border-bottom:0
 }
 
-.hero-visual {
-  align-self:stretch;
-  position:relative;
-  min-height:595px;
-  perspective:1000px
-}
-.editorial-scene {
-  position:relative;
-  height:100%;
-  min-height:595px;
-  overflow:hidden;
-  background:#ad9172;
-  isolation:isolate
-}
-.scene-wood {
-  position:absolute;
-  inset:-30% -35%;
-  transform:rotate(-15deg);
-  background:repeating-linear-gradient(91deg,transparent 0px,#4d35231c 1px,transparent 3px,transparent 12px),repeating-linear-gradient(89deg,#7b583c 0,#8e6949 44px,#795439 45px,#aa815b 47px,#8b6546 120px);
-  box-shadow:0 -1px 1px #604c36
-}
-.scene-light {
-  position:absolute;
-  inset:-30% -20%;
-  background:linear-gradient(114deg,transparent 25%,#fff4d74a 26%,#fff8e24a 37%,transparent 38%,transparent 44%,#fff8e25e 45%,#fff8e25e 65%,transparent 66%);
-  mix-blend-mode:screen;
-  transform:rotate(8deg)
-}
-.scene-shadow {
-  position:absolute;
-  width:160%;
-  height:20%;
-  background:#291f1570;
-  top:15%;
-  left:-25%;
-  transform:rotate(-39deg);
-  filter:blur(7px);
-  box-shadow:0 140px 18px #291f1540
-}
 .physical-card {
   aspect-ratio:1.586;
   width:315px;
@@ -376,33 +321,6 @@ section[id] {
   align-items:center;
   font-size:8px;
   letter-spacing:.01em
-}
-
-.hero-card-group {
-  position:absolute;
-  inset:0;
-  transform-style:preserve-3d
-}
-.hero-card-front {
-  position:absolute;
-  top:40%;
-  left:19%;
-  width:62%;
-  max-width:460px;
-  transform:rotate(-17deg);
-  padding:26px
-}
-
-.scene-vase {
-  position:absolute;
-  top:-7%;
-  right:-9%;
-  width:28%;
-  height:28%;
-  background:linear-gradient(100deg,#86755d,#d1c3aa 46%,#a8977b);
-  border-radius:50% 50% 40% 40%;
-  transform:rotate(-20deg);
-  box-shadow:-20px 30px 30px #3e2f2333
 }
 
 .demo-section {
@@ -989,9 +907,6 @@ section[id] {
     animation-iteration-count:1!important;
     transition-duration:.01ms!important;
     scroll-behavior:auto!important
-  }
-  .hero-card-group {
-    transform:none!important
   }
   .draggable-card {
     cursor:default
